@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30T06:13:14.407724+00:00",
-  "total": 154,
-  "ok": 146,
+  "date": "2026-11-30T23:58:37.812534+00:00",
+  "total": 153,
+  "ok": 145,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -415,12 +415,6 @@
     },
     {
       "url": "/diario/",
-      "status": "ok",
-      "http": 200,
-      "local": true
-    },
-    {
-      "url": "/previsao-surf/",
       "status": "ok",
       "http": 200,
       "local": true
