@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01T01:04:22.039380+00:00",
+  "date": "2026-12-02T01:14:13.818410+00:00",
   "total": 153,
   "ok": 145,
   "skipped": 8,
@@ -303,6 +303,11 @@
     },
     {
       "url": "https://viagens.asf.surf/",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "url": "https://viagens.asf.surf/#retiros-lapoint-2027",
       "status": "ok",
       "http": 200
     },
@@ -667,12 +672,6 @@
     },
     {
       "url": "indicacoes/",
-      "status": "ok",
-      "http": 200,
-      "local": true
-    },
-    {
-      "url": "indicacoes/black-friday/",
       "status": "ok",
       "http": 200,
       "local": true
