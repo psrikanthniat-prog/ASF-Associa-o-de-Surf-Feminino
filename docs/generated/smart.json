@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "new_tip": {
     "category": "Saúde",
     "title": "Treino de força",
@@ -10,14 +10,14 @@
     ]
   },
   "new_utility": {
-    "name": "Calculadora de Prancha",
-    "description": "Volume ideal",
-    "icon": "🧮"
+    "name": "Previsão de Ondas",
+    "description": "7 dias de previsão",
+    "icon": "🌊"
   },
   "improvements": [
     {
-      "type": "feature",
-      "title": "Medidor de condições do mar",
+      "type": "content",
+      "title": "Mais dicas técnicas avançadas",
       "priority": "high"
     },
     {
@@ -26,5 +26,5 @@
       "priority": "medium"
     }
   ],
-  "generated_at": "2026-12-03T13:12:46.832000"
+  "generated_at": "2026-12-04T07:31:36.890154"
 }
