@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "new_tip": {
     "category": "Técnica",
     "title": "Como fazer o bottom turn",
@@ -16,15 +16,15 @@
   },
   "improvements": [
     {
+      "type": "feature",
+      "title": "Medidor de condições do mar",
+      "priority": "high"
+    },
+    {
       "type": "layout",
       "title": "Modo escuro",
       "priority": "medium"
-    },
-    {
-      "type": "content",
-      "title": "Mais dicas técnicas avançadas",
-      "priority": "high"
     }
   ],
-  "generated_at": "2026-12-05T19:52:31.848649"
+  "generated_at": "2026-12-06T05:50:33.002891"
 }
