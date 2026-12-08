@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07T06:15:37.281579+00:00",
-  "total": 153,
-  "ok": 145,
+  "date": "2026-12-08T00:25:25.561309+00:00",
+  "total": 155,
+  "ok": 147,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -247,7 +247,17 @@
       "http": 200
     },
     {
+      "url": "https://previsao.asf.surf/#comparar-previsao",
+      "status": "ok",
+      "http": 200
+    },
+    {
       "url": "https://previsao.asf.surf/?lang=en",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "url": "https://previsao.asf.surf/?lang=en#comparar-previsao",
       "status": "ok",
       "http": 200
     },
