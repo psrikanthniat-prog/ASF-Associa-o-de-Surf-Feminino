@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "new_tip": {
     "category": "Equipamento",
     "title": "Qual leash escolher",
@@ -16,15 +16,15 @@
   },
   "improvements": [
     {
+      "type": "feature",
+      "title": "Medidor de condições do mar",
+      "priority": "high"
+    },
+    {
       "type": "layout",
       "title": "Modo escuro",
       "priority": "medium"
-    },
-    {
-      "type": "content",
-      "title": "Mais dicas técnicas avançadas",
-      "priority": "high"
     }
   ],
-  "generated_at": "2026-12-08T22:16:03.217285"
+  "generated_at": "2026-12-09T03:14:09.798979"
 }
