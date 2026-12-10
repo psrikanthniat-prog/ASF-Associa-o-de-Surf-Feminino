@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10T02:00:10.387176+00:00",
-  "total": 155,
-  "ok": 147,
+  "date": "2026-12-10T13:00:30.709828+00:00",
+  "total": 157,
+  "ok": 149,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -418,6 +418,18 @@
     },
     {
       "url": "/aprender/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "/asf-standard.css",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "/asf-standard.js",
       "status": "ok",
       "http": 200,
       "local": true

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "issues_found": 0,
+  "issues_found": 4,
   "improvements_available": 4,
-  "score": 84,
+  "score": 95,
   "suggested": [
     {
       "type": "seo",
@@ -10,10 +10,10 @@
       "impact": "medium"
     },
     {
-      "type": "js",
-      "change": "Lazy loading images",
+      "type": "css",
+      "change": "Hover animation on cards",
       "impact": "high"
     }
   ],
-  "timestamp": "2026-12-10T01:22:55.122447"
+  "timestamp": "2026-12-10T12:59:59.181015"
 }

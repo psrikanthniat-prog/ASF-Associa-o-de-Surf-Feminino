@@ -21,10 +21,10 @@
       "priority": "medium"
     },
     {
-      "type": "content",
-      "title": "Mais dicas técnicas avançadas",
+      "type": "feature",
+      "title": "Medidor de condições do mar",
       "priority": "high"
     }
   ],
-  "generated_at": "2026-12-10T01:22:55.021463"
+  "generated_at": "2026-12-10T12:59:59.078765"
 }
