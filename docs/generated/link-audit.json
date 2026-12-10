@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-09T19:59:07.756498+00:00",
+  "date": "2026-12-10T01:23:32.165383+00:00",
   "total": 155,
-  "ok": 147,
+  "ok": 146,
   "skipped": 8,
-  "broken_count": 0,
-  "broken": [],
+  "broken_count": 1,
+  "broken": [
+    "https://goldenhour.asf.surf/"
+  ],
   "results": [
     {
       "url": "https://achados.asf.surf/",
@@ -118,8 +120,8 @@
     },
     {
       "url": "https://goldenhour.asf.surf/",
-      "status": "ok",
-      "http": 200
+      "status": "broken",
+      "http": 503
     },
     {
       "url": "https://historia.asf.surf/",
