@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "new_tip": {
     "category": "Saúde",
     "title": "Treino de força",
@@ -16,9 +16,9 @@
   },
   "improvements": [
     {
-      "type": "feature",
-      "title": "Medidor de condições do mar",
-      "priority": "high"
+      "type": "layout",
+      "title": "Modo escuro",
+      "priority": "medium"
     },
     {
       "type": "content",
@@ -26,5 +26,5 @@
       "priority": "high"
     }
   ],
-  "generated_at": "2026-12-11T08:53:35.928942"
+  "generated_at": "2026-12-12T04:00:34.304596"
 }
