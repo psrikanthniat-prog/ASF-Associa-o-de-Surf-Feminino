@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-16T16:42:47.077904+00:00",
+  "date": "2026-12-16T20:14:08.457759+00:00",
   "total": 157,
-  "ok": 149,
+  "ok": 148,
   "skipped": 8,
-  "broken_count": 0,
-  "broken": [],
+  "broken_count": 1,
+  "broken": [
+    "assets/css/home-journey.css"
+  ],
   "results": [
     {
       "url": "https://achados.asf.surf/",
@@ -556,8 +558,8 @@
     },
     {
       "url": "assets/css/home-journey.css",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": "TimeoutError",
       "local": true
     },
     {
