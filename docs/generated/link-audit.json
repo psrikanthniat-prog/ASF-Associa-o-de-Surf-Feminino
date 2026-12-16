@@ -1,13 +1,10 @@
 {
-  "date": "2026-12-16T01:55:21.354314+00:00",
+  "date": "2026-12-16T04:59:10.327510+00:00",
   "total": 157,
-  "ok": 147,
+  "ok": 149,
   "skipped": 8,
-  "broken_count": 2,
-  "broken": [
-    "aprender/index.html",
-    "parcerias/villa-blu/"
-  ],
+  "broken_count": 0,
+  "broken": [],
   "results": [
     {
       "url": "https://achados.asf.surf/",
@@ -493,8 +490,8 @@
     },
     {
       "url": "aprender/index.html",
-      "status": "broken",
-      "http": "URLError",
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
@@ -793,8 +790,8 @@
     },
     {
       "url": "parcerias/villa-blu/",
-      "status": "broken",
-      "http": "URLError",
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
