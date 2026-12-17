@@ -1,12 +1,10 @@
 {
-  "date": "2026-12-17T17:28:39.960710+00:00",
+  "date": "2026-12-17T21:47:11.989648+00:00",
   "total": 157,
-  "ok": 148,
+  "ok": 149,
   "skipped": 8,
-  "broken_count": 1,
-  "broken": [
-    "https://checklist.asf.surf/"
-  ],
+  "broken_count": 0,
+  "broken": [],
   "results": [
     {
       "url": "https://achados.asf.surf/",
@@ -60,8 +58,8 @@
     },
     {
       "url": "https://checklist.asf.surf/",
-      "status": "broken",
-      "http": 503
+      "status": "ok",
+      "http": 200
     },
     {
       "url": "https://comunidade.asf.surf/",
