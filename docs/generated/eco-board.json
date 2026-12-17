@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "board_tip": {
-    "title": "Funboard: A versátil",
-    "content": "Funboards (7'0\"-8'6\") são ideais para evolução. Mais ágil que longboard, mantém estabilidade.",
+    "title": "Longboard: O clássico",
+    "content": "Longboards (9'0\"+) são perfeitas para ondas pequenas e estabilidade.",
     "tags": [
-      "Funboard",
-      "Evolução"
+      "Longboard",
+      "Clássico"
     ]
   },
   "eco_tip": {
@@ -14,5 +14,5 @@
     "category": "Sustentabilidade"
   },
   "daily_message": "Você sabia? O bloco Phenix Teccel pode ser reciclado!",
-  "generated_at": "2026-12-16T23:45:40.781125"
+  "generated_at": "2026-12-17T04:40:28.964497"
 }
