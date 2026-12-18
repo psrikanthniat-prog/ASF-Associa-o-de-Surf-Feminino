@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17T21:47:11.989648+00:00",
-  "total": 157,
-  "ok": 149,
+  "date": "2026-12-18T03:57:19.662207+00:00",
+  "total": 158,
+  "ok": 150,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -430,6 +430,12 @@
     },
     {
       "url": "/asf-standard.js",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "/beneficios/",
       "status": "ok",
       "http": 200,
       "local": true
