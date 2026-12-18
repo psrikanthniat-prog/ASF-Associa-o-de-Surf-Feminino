@@ -1,12 +1,10 @@
 {
-  "date": "2026-12-18T17:38:20.299958+00:00",
+  "date": "2026-12-18T21:36:13.411543+00:00",
   "total": 159,
-  "ok": 150,
+  "ok": 151,
   "skipped": 8,
-  "broken_count": 1,
-  "broken": [
-    "apps-em-destaque.html"
-  ],
+  "broken_count": 0,
+  "broken": [],
   "results": [
     {
       "url": "https://achados.asf.surf/",
@@ -474,8 +472,8 @@
     },
     {
       "url": "apps-em-destaque.html",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
