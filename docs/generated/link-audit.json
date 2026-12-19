@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18T21:36:13.411543+00:00",
-  "total": 159,
-  "ok": 151,
+  "date": "2026-12-19T03:53:28.362058+00:00",
+  "total": 160,
+  "ok": 152,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -688,6 +688,12 @@
     },
     {
       "url": "guias/boletim-das-ondas/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "guias/boletim-das-ondas/en/",
       "status": "ok",
       "http": 200,
       "local": true
