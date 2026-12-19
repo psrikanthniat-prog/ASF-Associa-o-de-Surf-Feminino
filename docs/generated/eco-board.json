@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
   "board_tip": {
-    "title": "Longboard: O clássico",
-    "content": "Longboards (9'0\"+) são perfeitas para ondas pequenas e estabilidade.",
+    "title": "Funboard: A versátil",
+    "content": "Funboards (7'0\"-8'6\") são ideais para evolução. Mais ágil que longboard, mantém estabilidade.",
     "tags": [
-      "Longboard",
-      "Clássico"
+      "Funboard",
+      "Evolução"
     ]
   },
   "eco_tip": {
@@ -14,5 +14,5 @@
     "category": "Sustentabilidade"
   },
   "daily_message": "Alongue ombros e costas antes de entrar na água!",
-  "generated_at": "2026-12-19T03:52:47.815861"
+  "generated_at": "2026-12-19T11:29:32.137982"
 }

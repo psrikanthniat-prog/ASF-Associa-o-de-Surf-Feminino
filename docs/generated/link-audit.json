@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19T03:53:28.362058+00:00",
-  "total": 160,
-  "ok": 152,
+  "date": "2026-12-19T11:30:07.212010+00:00",
+  "total": 165,
+  "ok": 157,
   "skipped": 8,
   "broken_count": 0,
   "broken": [],
@@ -705,6 +705,12 @@
       "local": true
     },
     {
+      "url": "guias/pos-surf-e-aprendizado/en/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
       "url": "hospedagens/",
       "status": "ok",
       "http": 200,
@@ -795,7 +801,19 @@
       "local": true
     },
     {
+      "url": "parcerias/en/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
       "url": "parcerias/lapoint/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "parcerias/lapoint/en/",
       "status": "ok",
       "http": 200,
       "local": true
@@ -807,7 +825,19 @@
       "local": true
     },
     {
+      "url": "parcerias/surfside-maresias/en/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
       "url": "parcerias/villa-blu/",
+      "status": "ok",
+      "http": 200,
+      "local": true
+    },
+    {
+      "url": "parcerias/villa-blu/en/",
       "status": "ok",
       "http": 200,
       "local": true

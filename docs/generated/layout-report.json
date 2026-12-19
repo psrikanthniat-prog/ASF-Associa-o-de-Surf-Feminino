@@ -2,18 +2,18 @@
   "date": "2026-12-19",
   "issues_found": 3,
   "improvements_available": 4,
-  "score": 85,
+  "score": 87,
   "suggested": [
+    {
+      "type": "seo",
+      "change": "Meta tags optimization",
+      "impact": "medium"
+    },
     {
       "type": "css",
       "change": "Hover animation on cards",
       "impact": "high"
-    },
-    {
-      "type": "css",
-      "change": "Better header gradient",
-      "impact": "high"
     }
   ],
-  "timestamp": "2026-12-19T03:52:47.865953"
+  "timestamp": "2026-12-19T11:29:32.170784"
 }
