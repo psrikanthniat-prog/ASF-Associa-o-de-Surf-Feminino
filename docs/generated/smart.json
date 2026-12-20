@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "new_tip": {
-    "category": "Técnica",
-    "title": "Como fazer o bottom turn",
-    "content": "O bottom turn é a base. Transfira o peso para o pé da frente e gire a prancha.",
+    "category": "Equipamento",
+    "title": "Qual leash escolher",
+    "content": "Use leash do mesmo tamanho ou ligeiramente menor que a prancha.",
     "tags": [
-      "Técnica",
-      "Manobras"
+      "Equipamento",
+      "Leash"
     ]
   },
   "new_utility": {
@@ -16,15 +16,15 @@
   },
   "improvements": [
     {
+      "type": "layout",
+      "title": "Modo escuro",
+      "priority": "medium"
+    },
+    {
       "type": "content",
       "title": "Mais dicas técnicas avançadas",
       "priority": "high"
-    },
-    {
-      "type": "feature",
-      "title": "Medidor de condições do mar",
-      "priority": "high"
     }
   ],
-  "generated_at": "2026-12-19T20:52:42.896719"
+  "generated_at": "2026-12-20T03:40:29.434715"
 }
