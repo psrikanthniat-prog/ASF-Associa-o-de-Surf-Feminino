@@ -16,15 +16,15 @@
   },
   "improvements": [
     {
-      "type": "feature",
-      "title": "Medidor de condições do mar",
-      "priority": "high"
-    },
-    {
       "type": "content",
       "title": "Mais dicas técnicas avançadas",
       "priority": "high"
+    },
+    {
+      "type": "layout",
+      "title": "Modo escuro",
+      "priority": "medium"
     }
   ],
-  "generated_at": "2026-12-24T17:37:07.041951"
+  "generated_at": "2026-12-24T22:29:18.083202"
 }
