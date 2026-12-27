@@ -21,10 +21,10 @@
       "priority": "high"
     },
     {
-      "type": "feature",
-      "title": "Medidor de condições do mar",
-      "priority": "high"
+      "type": "layout",
+      "title": "Modo escuro",
+      "priority": "medium"
     }
   ],
-  "generated_at": "2026-12-27T12:40:28.666028"
+  "generated_at": "2026-12-27T17:18:50.881090"
 }
