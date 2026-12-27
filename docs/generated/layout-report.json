@@ -2,18 +2,18 @@
   "date": "2026-12-27",
   "issues_found": 0,
   "improvements_available": 4,
-  "score": 93,
+  "score": 82,
   "suggested": [
-    {
-      "type": "css",
-      "change": "Better header gradient",
-      "impact": "high"
-    },
     {
       "type": "seo",
       "change": "Meta tags optimization",
       "impact": "medium"
+    },
+    {
+      "type": "js",
+      "change": "Lazy loading images",
+      "impact": "high"
     }
   ],
-  "timestamp": "2026-12-27T17:18:50.947014"
+  "timestamp": "2026-12-27T21:52:56.787603"
 }
