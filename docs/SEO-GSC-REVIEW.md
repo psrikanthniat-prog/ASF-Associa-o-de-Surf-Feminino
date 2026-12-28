@@ -1,6 +1,6 @@
 # 📈 Revisao SEO Semanal — rede ASF
 
-_Gerado em 21/12/2026 20:43 UTC pelo workflow gsc-seo-review_
+_Gerado em 28/12/2026 21:56 UTC pelo workflow gsc-seo-review_
 
 ## Sitemaps (13 propriedades-chave)
 
