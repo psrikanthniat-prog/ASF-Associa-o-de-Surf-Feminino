@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-28",
-  "issues_found": 0,
+  "date": "2026-12-29",
+  "issues_found": 5,
   "improvements_available": 4,
-  "score": 91,
+  "score": 82,
   "suggested": [
-    {
-      "type": "seo",
-      "change": "Meta tags optimization",
-      "impact": "medium"
-    },
     {
       "type": "js",
       "change": "Lazy loading images",
       "impact": "high"
+    },
+    {
+      "type": "seo",
+      "change": "Meta tags optimization",
+      "impact": "medium"
     }
   ],
-  "timestamp": "2026-12-28T21:25:09.297953"
+  "timestamp": "2026-12-29T01:29:11.149456"
 }
