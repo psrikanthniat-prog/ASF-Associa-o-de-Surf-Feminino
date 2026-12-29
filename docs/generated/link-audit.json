@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29T19:26:54.714653+00:00",
+  "date": "2026-12-29T23:06:02.044361+00:00",
   "total": 165,
-  "ok": 61,
+  "ok": 60,
   "skipped": 8,
-  "broken_count": 96,
+  "broken_count": 97,
   "broken": [
     "https://asf.surf/",
     "https://asf.surf/emitir.html",
@@ -46,6 +46,7 @@
     "assets/css/home-modernization.css",
     "assets/css/surf-tips.css",
     "assets/images/asf-logo-small.png",
+    "assets/js/inline/asf-inline-01.js",
     "assets/js/inline/asf-inline-02.js",
     "assets/js/inline/asf-inline-03.js",
     "assets/js/inline/asf-inline-05.js",
@@ -689,8 +690,8 @@
     },
     {
       "url": "assets/js/inline/asf-inline-01.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 526,
       "local": true
     },
     {
