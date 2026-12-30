@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30T13:41:04.243131+00:00",
+  "date": "2026-12-30T18:21:20.299484+00:00",
   "total": 165,
   "ok": 103,
   "skipped": 8,
@@ -18,6 +18,7 @@
     "/beneficios/en/",
     "/calendario/",
     "/diario/",
+    "app.js",
     "apps-em-destaque.html",
     "apps/",
     "aprender/",
@@ -39,7 +40,6 @@
     "guias/pos-surf-e-aprendizado/en/",
     "hospedagens/",
     "indicacoes/",
-    "indicacoes/equipamento-na-praia.webp",
     "manifest.json",
     "mareas/",
     "parcerias/",
@@ -521,8 +521,8 @@
     },
     {
       "url": "app.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 526,
       "local": true
     },
     {
@@ -779,8 +779,8 @@
     },
     {
       "url": "indicacoes/equipamento-na-praia.webp",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {

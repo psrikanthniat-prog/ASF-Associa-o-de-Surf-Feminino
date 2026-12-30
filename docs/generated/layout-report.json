@@ -2,18 +2,18 @@
   "date": "2026-12-30",
   "issues_found": 5,
   "improvements_available": 4,
-  "score": 75,
+  "score": 84,
   "suggested": [
-    {
-      "type": "css",
-      "change": "Hover animation on cards",
-      "impact": "high"
-    },
     {
       "type": "seo",
       "change": "Meta tags optimization",
       "impact": "medium"
+    },
+    {
+      "type": "js",
+      "change": "Lazy loading images",
+      "impact": "high"
     }
   ],
-  "timestamp": "2026-12-30T13:40:42.567319"
+  "timestamp": "2026-12-30T18:20:44.704251"
 }
