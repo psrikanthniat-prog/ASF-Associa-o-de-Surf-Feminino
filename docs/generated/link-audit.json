@@ -1,64 +1,79 @@
 {
-  "date": "2026-12-30T18:21:20.299484+00:00",
+  "date": "2026-12-30T18:54:12.197799+00:00",
   "total": 165,
-  "ok": 103,
+  "ok": 88,
   "skipped": 8,
-  "broken_count": 54,
+  "broken_count": 69,
   "broken": [
-    "https://asf.surf/",
     "https://asf.surf/emitir.html",
-    "./",
+    "./asf-bottomnav.js",
+    "./asf-mural.css",
+    "./asf-mural.js",
+    "./asf-navigation-a11y.js",
     "./carteirinhas.html",
     "./diario/",
-    "./index.html",
     "./mural/",
     "./previsao-surf/",
     "/aprender/",
+    "/asf-standard.css",
+    "/asf-standard.js",
     "/beneficios/",
     "/beneficios/en/",
     "/calendario/",
     "/diario/",
+    "app-posts.js",
     "app.js",
     "apps-em-destaque.html",
-    "apps/",
     "aprender/",
     "aprender/como-comecar-a-surfar-mulheres.html",
     "aprender/etiqueta-no-mar.html",
     "aprender/index.html",
     "aprender/primeira-prancha-de-surf.html",
-    "beneficios/",
+    "asf-fixes.js",
+    "asf-home-quality.js",
+    "asf-ux.js",
+    "assets/asf-logo-512.png",
+    "assets/js/inline/asf-inline-01.js",
+    "assets/js/inline/asf-inline-02.js",
+    "assets/js/inline/asf-inline-03.js",
+    "assets/js/inline/asf-inline-05.js",
+    "assets/js/inline/asf-inline-06.js",
+    "carteirinha.js",
     "contato.html",
-    "cookies.html",
     "data/app-links.json",
+    "data/apps-count.js",
+    "data/translations.js",
     "destaques-rede.html",
     "diario/",
     "emitir.html",
-    "guia-apps.html",
     "guias/boletim-das-ondas/",
     "guias/boletim-das-ondas/en/",
     "guias/pos-surf-e-aprendizado/",
     "guias/pos-surf-e-aprendizado/en/",
     "hospedagens/",
     "indicacoes/",
+    "indicacoes/equipamento-na-praia.webp",
+    "js/asf-i18n.js",
+    "js/home-articles.js",
+    "js/home-compact.js",
+    "js/home-conquistas.js",
+    "js/home-journey.js",
+    "js/home-main.js",
+    "js/home-quiz-i18n.js",
+    "js/surf-tips.js",
     "manifest.json",
     "mareas/",
-    "parcerias/",
-    "parcerias/en/",
-    "parcerias/lapoint/",
-    "parcerias/lapoint/en/",
-    "parcerias/surfside-maresias/",
-    "parcerias/surfside-maresias/en/",
-    "parcerias/villa-blu/",
-    "parcerias/villa-blu/en/",
+    "newsletter/config.js",
     "prancha-ideal/",
     "previsao-surf/",
-    "privacidade.html",
     "quiz/",
     "recuperar-carteirinha.html",
     "sessoes-interativas.html",
-    "sobre.html",
-    "surf-trip/",
-    "termos-de-uso.html"
+    "surf-calculator.js",
+    "surf-culture.js",
+    "surf-goals.js",
+    "surf-news.js",
+    "surf-trip/"
   ],
   "results": [
     {
@@ -83,13 +98,13 @@
     },
     {
       "url": "https://asf.surf/",
-      "status": "broken",
-      "http": 526
+      "status": "ok",
+      "http": 200
     },
     {
       "url": "https://asf.surf/emitir.html",
       "status": "broken",
-      "http": 526
+      "http": 503
     },
     {
       "url": "https://atlas.asf.surf/",
@@ -413,164 +428,164 @@
     },
     {
       "url": "./",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "./asf-bottomnav.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "./asf-mural.css",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "./asf-mural.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "./asf-navigation-a11y.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "./carteirinhas.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "./diario/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "./index.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "./mural/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "./previsao-surf/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "/aprender/",
       "status": "broken",
-      "http": 526,
+      "http": 400,
       "local": true
     },
     {
       "url": "/asf-standard.css",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 400,
       "local": true
     },
     {
       "url": "/asf-standard.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 400,
       "local": true
     },
     {
       "url": "/beneficios/",
       "status": "broken",
-      "http": 526,
+      "http": 400,
       "local": true
     },
     {
       "url": "/beneficios/en/",
       "status": "broken",
-      "http": 526,
+      "http": 400,
       "local": true
     },
     {
       "url": "/calendario/",
       "status": "broken",
-      "http": 526,
+      "http": 400,
       "local": true
     },
     {
       "url": "/diario/",
       "status": "broken",
-      "http": 526,
+      "http": 400,
       "local": true
     },
     {
       "url": "app-posts.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "app.js",
       "status": "broken",
-      "http": 526,
+      "http": 404,
       "local": true
     },
     {
       "url": "apps-em-destaque.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "apps/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "aprender/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "aprender/como-comecar-a-surfar-mulheres.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "aprender/etiqueta-no-mar.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "aprender/index.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "aprender/primeira-prancha-de-surf.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "asf-fixes.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
@@ -581,8 +596,8 @@
     },
     {
       "url": "asf-home-quality.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
@@ -605,14 +620,14 @@
     },
     {
       "url": "asf-ux.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "assets/asf-logo-512.png",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
@@ -647,296 +662,296 @@
     },
     {
       "url": "assets/js/inline/asf-inline-01.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "assets/js/inline/asf-inline-02.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "assets/js/inline/asf-inline-03.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "assets/js/inline/asf-inline-05.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "assets/js/inline/asf-inline-06.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "beneficios/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "carteirinha.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "contato.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "cookies.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "data/app-links.json",
       "status": "broken",
-      "http": 526,
+      "http": 404,
       "local": true
     },
     {
       "url": "data/apps-count.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "data/translations.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "destaques-rede.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "diario/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "emitir.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "guia-apps.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "guias/boletim-das-ondas/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "guias/boletim-das-ondas/en/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "guias/pos-surf-e-aprendizado/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "guias/pos-surf-e-aprendizado/en/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "hospedagens/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "indicacoes/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "indicacoes/equipamento-na-praia.webp",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/asf-i18n.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-articles.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-compact.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-conquistas.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-journey.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-main.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/home-quiz-i18n.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "js/surf-tips.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "manifest.json",
       "status": "broken",
-      "http": 526,
+      "http": 404,
       "local": true
     },
     {
       "url": "mareas/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "newsletter/config.js",
+      "status": "broken",
+      "http": 404,
+      "local": true
+    },
+    {
+      "url": "parcerias/",
       "status": "ok",
       "http": 200,
       "local": true
     },
     {
-      "url": "parcerias/",
-      "status": "broken",
-      "http": 526,
-      "local": true
-    },
-    {
       "url": "parcerias/en/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/lapoint/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/lapoint/en/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/surfside-maresias/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/surfside-maresias/en/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/villa-blu/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "parcerias/villa-blu/en/",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "prancha-ideal/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "previsao-surf/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "privacidade.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
       "url": "quiz/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "recuperar-carteirinha.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "sessoes-interativas.html",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "sobre.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
@@ -947,38 +962,38 @@
     },
     {
       "url": "surf-calculator.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "surf-culture.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "surf-goals.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "surf-news.js",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 404,
       "local": true
     },
     {
       "url": "surf-trip/",
       "status": "broken",
-      "http": 526,
+      "http": 503,
       "local": true
     },
     {
       "url": "termos-de-uso.html",
-      "status": "broken",
-      "http": 526,
+      "status": "ok",
+      "http": 200,
       "local": true
     }
   ]
