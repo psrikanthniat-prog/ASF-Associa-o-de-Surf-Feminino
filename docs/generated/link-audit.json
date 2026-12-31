@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-31T13:54:18.410064+00:00",
+  "date": "2026-12-31T18:33:12.473996+00:00",
   "total": 165,
-  "ok": 114,
+  "ok": 115,
   "skipped": 8,
-  "broken_count": 43,
+  "broken_count": 42,
   "broken": [
     "./asf-bottomnav.js",
     "./asf-mural.css",
     "./asf-mural.js",
     "./asf-navigation-a11y.js",
-    "./carteirinhas.html",
     "./mural/",
     "/aprender/",
     "/asf-standard.css",
@@ -432,8 +431,8 @@
     },
     {
       "url": "./carteirinhas.html",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
