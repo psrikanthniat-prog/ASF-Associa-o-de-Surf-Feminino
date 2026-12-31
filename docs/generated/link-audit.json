@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-30T23:16:50.225390+00:00",
+  "date": "2026-12-31T05:00:29.111807+00:00",
   "total": 165,
-  "ok": 111,
+  "ok": 114,
   "skipped": 8,
-  "broken_count": 46,
+  "broken_count": 43,
   "broken": [
-    "https://asf.surf/emitir.html",
     "./asf-bottomnav.js",
     "./asf-mural.css",
     "./asf-mural.js",
@@ -34,7 +33,6 @@
     "data/app-links.json",
     "data/apps-count.js",
     "data/translations.js",
-    "emitir.html",
     "js/asf-i18n.js",
     "js/home-articles.js",
     "js/home-compact.js",
@@ -45,7 +43,6 @@
     "js/surf-tips.js",
     "manifest.json",
     "newsletter/config.js",
-    "recuperar-carteirinha.html",
     "sessoes-interativas.html",
     "surf-calculator.js",
     "surf-culture.js",
@@ -80,8 +77,8 @@
     },
     {
       "url": "https://asf.surf/emitir.html",
-      "status": "broken",
-      "http": 503
+      "status": "ok",
+      "http": 200
     },
     {
       "url": "https://atlas.asf.surf/",
@@ -723,8 +720,8 @@
     },
     {
       "url": "emitir.html",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
@@ -915,8 +912,8 @@
     },
     {
       "url": "recuperar-carteirinha.html",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
