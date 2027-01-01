@@ -1,19 +1,19 @@
 {
   "date": "2027-01-01",
-  "issues_found": 0,
+  "issues_found": 4,
   "improvements_available": 4,
-  "score": 78,
+  "score": 92,
   "suggested": [
     {
-      "type": "js",
-      "change": "Lazy loading images",
+      "type": "css",
+      "change": "Better header gradient",
       "impact": "high"
     },
     {
-      "type": "seo",
-      "change": "Meta tags optimization",
-      "impact": "medium"
+      "type": "css",
+      "change": "Hover animation on cards",
+      "impact": "high"
     }
   ],
-  "timestamp": "2027-01-01T05:23:48.470825"
+  "timestamp": "2027-01-01T14:30:02.769225"
 }
