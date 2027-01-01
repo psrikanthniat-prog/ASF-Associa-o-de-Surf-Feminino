@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "issues_found": 0,
   "improvements_available": 4,
-  "score": 92,
+  "score": 78,
   "suggested": [
     {
       "type": "js",
@@ -10,10 +10,10 @@
       "impact": "high"
     },
     {
-      "type": "css",
-      "change": "Hover animation on cards",
-      "impact": "high"
+      "type": "seo",
+      "change": "Meta tags optimization",
+      "impact": "medium"
     }
   ],
-  "timestamp": "2026-12-31T23:09:53.798885"
+  "timestamp": "2027-01-01T05:23:48.470825"
 }
