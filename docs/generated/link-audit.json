@@ -1,15 +1,14 @@
 {
-  "date": "2027-01-01T19:16:06.253970+00:00",
+  "date": "2027-01-01T23:15:36.332605+00:00",
   "total": 165,
-  "ok": 115,
+  "ok": 117,
   "skipped": 8,
-  "broken_count": 42,
+  "broken_count": 40,
   "broken": [
     "./asf-bottomnav.js",
     "./asf-mural.css",
     "./asf-mural.js",
     "./asf-navigation-a11y.js",
-    "./mural/",
     "/aprender/",
     "/asf-standard.css",
     "/asf-standard.js",
@@ -42,7 +41,6 @@
     "js/surf-tips.js",
     "manifest.json",
     "newsletter/config.js",
-    "sessoes-interativas.html",
     "surf-calculator.js",
     "surf-culture.js",
     "surf-goals.js",
@@ -449,8 +447,8 @@
     },
     {
       "url": "./mural/",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
@@ -917,8 +915,8 @@
     },
     {
       "url": "sessoes-interativas.html",
-      "status": "broken",
-      "http": 503,
+      "status": "ok",
+      "http": 200,
       "local": true
     },
     {
